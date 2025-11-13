@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm golddydev</h1>
+<h1 align="center">Hi, I'm Golddy</h1>
 
 <h3 align="center">Doing, Learning, Enjoying programming</h3>
 
