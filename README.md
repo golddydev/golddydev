@@ -6,7 +6,7 @@
 
 - `Where am I` Studying open-source projects, Contributing to them
 
-- `Which blockchains am I at` Cardano & Bitcoin & Sui (Learning other blockchains)
+- `Which blockchains am I at` Cardano & Bitcoin & Near (Learning other blockchains)
 
 - `Favourite food` Sashimi & Sushi 🍣🥢
 
